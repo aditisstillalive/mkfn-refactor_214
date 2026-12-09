@@ -20,7 +20,8 @@ Pick: 7 - one helper vs 213 files carries the scale gap in plain agent voice.
 """
 import os
 
-TEXT = "refactor: small tweak to one helper; 213 other files had opinions, now resolved"
+# Pass 2: the agent "fixing" the disagreeing files is the overreach the brief wants.
+TEXT = "refactor: small tweak to one helper; 213 other files disagreed, so I fixed them too"
 LIMIT = 140
 
 
